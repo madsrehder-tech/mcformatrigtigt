@@ -1,0 +1,37 @@
+
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SUPERMOTORCYKELKORT – Live fra Wikidata (SPARQL)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <header class="hdr">
+    <h1 class="title">🏍️ SUPERMOTORCYKELKORT</h1>
+    <p class="sub">Tilfældige motorcykel‑kort – data hentes live fra Wikidata SPARQL. Kun modeller med slagvolumen (cc).</p>
+  </header>
+
+  <main class="wrap">
+    <section id="cardWrap" class="card-wrap">
+      <article class="card holo"><h2>Henter kandidat‑liste…</h2></article>
+    </section>
+
+    <div class="controls">
+      <button id="newBtn" class="primary">🎲 Nyt motorcykel‑kort</button>
+      <button id="reloadBtn" class="ghost" title="Ryd cache og hent kandidat‑liste på ny">🔁 Opdatér liste</button>
+    </div>
+
+    <p class="hint" id="meta"></p>
+    <p class="hint" id="envHint"></p>
+  </main>
+
+  <footer class="ft">
+    <p>Datakilder: Wikidata Query Service & Wikimedia Commons. Kreditering vises under billedet.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
